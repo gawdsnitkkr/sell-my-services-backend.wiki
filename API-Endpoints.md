@@ -1,6 +1,6 @@
 - Search Sellers 
 
-  `GET /search/sellers?longitude=77.8&latitude=13.2&searchText=captain`
+  `GET` `/search/sellers?longitude=77.8&latitude=13.2&searchText=captain`
 
   ```{
      "result": [
@@ -17,3 +17,10 @@
             ]
   }
   ```
+
+- Update Seller
+`PUT` `/auth/sellers/sellers/`
+
+  Authentication required: `true`
+
+  Params: `id` and what you want to update
